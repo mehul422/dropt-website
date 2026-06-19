@@ -1,0 +1,6 @@
+{
+  "name": "Dropt",
+  "description": "Silent cinematic messaging and hyper-personalized matchmaking onboarding experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
