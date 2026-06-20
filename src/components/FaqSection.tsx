@@ -44,7 +44,7 @@ export default function FaqSection() {
   };
 
   return (
-    <section id="faq-section" className="py-20 border-t border-zinc-900/60 bg-transparent relative">
+    <section id="faq-section" className="py-20 bg-transparent relative">
       {/* Background soft glow elements */}
       <div className="absolute top-1/4 right-10 w-96 h-96 bg-purple-950/5 blur-[120px] rounded-full pointer-events-none"></div>
 

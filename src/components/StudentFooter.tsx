@@ -9,7 +9,7 @@ import { Mail, Shield, MessageCircle } from 'lucide-react';
 
 export default function StudentFooter() {
   return (
-    <footer className="w-full max-w-6xl mx-auto px-6 pb-16 pt-12 border-t border-zinc-900 bg-transparent relative z-20">
+    <footer className="w-full max-w-6xl mx-auto px-6 pb-16 pt-12 bg-transparent relative z-20">
       
       {/* Decorative Warm Accent Ambient Glow */}
       <div className="absolute bottom-0 left-1/3 -translate-x-1/2 w-64 h-64 bg-purple-950/5 blur-[100px] rounded-full pointer-events-none"></div>

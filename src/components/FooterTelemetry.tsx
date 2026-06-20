@@ -19,7 +19,7 @@ export default function FooterTelemetry() {
   }, []);
 
   return (
-    <footer className="w-full max-w-7xl mx-auto px-6 md:px-12 pb-12 pt-8 border-t border-zinc-900/60 flex flex-col md:flex-row items-start md:items-center justify-between relative z-20 gap-6 text-zinc-500 text-xs">
+    <footer className="w-full max-w-7xl mx-auto px-6 md:px-12 pb-12 pt-8 flex flex-col md:flex-row items-start md:items-center justify-between relative z-20 gap-6 text-zinc-500 text-xs">
       <div className="flex flex-col md:flex-row gap-6 md:gap-12">
         <div className="space-y-1">
           <p className="text-[10px] text-zinc-600 uppercase tracking-widest font-mono">Region Network</p>

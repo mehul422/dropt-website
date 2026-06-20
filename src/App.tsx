@@ -201,7 +201,7 @@ export default function App() {
       </section>
 
       {/* SECTION 2: THE INTERACTIVE DEMO (SPLIT SCREEN MATRIX ON DESKTOP) */}
-      <section id="interactive-demo" className="relative z-10 w-full max-w-7xl mx-auto px-6 md:px-12 py-16 md:py-24 border-t border-zinc-900/40 bg-transparent">
+      <section id="interactive-demo" className="relative z-10 w-full max-w-7xl mx-auto px-6 md:px-12 py-16 md:py-24 bg-transparent">
         
         {/* Dynamic decorative backdrop circles to isolate focus */}
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[500px] bg-purple-950/5 blur-[150px] pointer-events-none rounded-full"></div>

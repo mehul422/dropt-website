@@ -46,7 +46,7 @@ export default function ResultsNodes() {
   const animateEntrance = typeof window !== 'undefined' && sessionStorage.getItem('dropt_visited_animations') !== 'true';
 
   return (
-    <section id="results-nodes" className="py-20 border-t border-zinc-900/60 bg-transparent relative">
+    <section id="results-nodes" className="py-20 bg-transparent relative">
       {/* Visual background ambient glow */}
       <div className="absolute top-1/2 right-1/4 w-80 h-80 bg-zinc-900/10 blur-[130px] rounded-full pointer-events-none"></div>
 

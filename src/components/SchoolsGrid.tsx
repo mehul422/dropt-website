@@ -84,7 +84,7 @@ export default function SchoolsGrid() {
   const animateEntrance = typeof window !== 'undefined' && sessionStorage.getItem('dropt_visited_animations') !== 'true';
 
   return (
-    <section id="schools-grid" className="py-24 border-t border-zinc-900 bg-transparent relative overflow-hidden">
+    <section id="schools-grid" className="py-24 bg-transparent relative overflow-hidden">
       {/* Visual glowing blobs */}
       <div className="absolute top-1/4 right-0 w-96 h-96 bg-purple-950/10 blur-[140px] rounded-full pointer-events-none"></div>
       <div className="absolute bottom-1/4 left-0 w-96 h-96 bg-zinc-900/30 blur-[150px] rounded-full pointer-events-none"></div>

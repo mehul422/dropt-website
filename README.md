@@ -1,20 +1,46 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Dropt Website
 
-# Run and deploy your AI Studio app
+The official landing page and web application for Dropt.
 
-This contains everything you need to run your app locally.
+## Prerequisites
 
-View your app in AI Studio: https://ai.studio/apps/e7d73b00-8208-49dc-abad-fbe0cb0e8c92
+Before running the application locally, make sure you have the following installed:
 
-## Run Locally
+- **Node.js** (LTS version recommended, v18 or higher)
+- **npm** (comes packaged with Node.js)
 
-**Prerequisites:**  Node.js
+## Local Setup & Launch Instructions
 
+Follow these steps to run the application on your local machine:
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+1. **Clone the repository** (or navigate to the project directory):
+   ```bash
+   cd dropt-app
+   ```
+
+2. **Install dependencies**:
+   ```bash
+   npm install
+   ```
+
+3. **Start the local development server**:
+   ```bash
+   npm run dev
+   ```
+   Once started, the terminal will provide a local URL (typically `http://localhost:5173`). Open this link in your browser to view the application with hot reloading enabled.
+
+## Production Build & Preview
+
+To build and preview the optimized production assets locally:
+
+1. **Build the project**:
+   ```bash
+   npm run build
+   ```
+   This compiles and outputs the production-ready static files into the `dist` directory.
+
+2. **Preview the production build**:
+   ```bash
+   npm run preview
+   ```
+   This starts a local static web server to preview the built `dist` files precisely as they would behave in production.
